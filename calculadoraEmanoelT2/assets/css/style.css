@@ -1,0 +1,30 @@
+body {
+    background-image: url(../imagens/imagem-fundo.jpg);
+    display: flex;
+    justify-content: center;
+    height: 100vh;
+    align-items: center;
+}
+
+section {
+    background-color: #4b5c49;
+    width: 50vw;
+    height: 50vh;
+}
+
+h1 {
+    color: white;
+}
+
+label {
+    color: white;
+}
+
+button {
+    background-color: #f1c21a;
+    color: #4b5c49;
+}
+
+p {
+    color: white;
+}
